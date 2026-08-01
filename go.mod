@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/kevinburke/ssh_config v1.6.0
-	github.com/scaryrawr/devssh v0.0.0-20260619234903-31cb1be9cb41
+	github.com/scaryrawr/devssh v0.0.0-20260801013345-9a3e09a35fa5
 )
 
 require (
